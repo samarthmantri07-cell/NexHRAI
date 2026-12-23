@@ -22,21 +22,31 @@ __pycache__/
 *.pyo
 *.pyd
 .python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
 
 # ===============================
 # Environment Variables
 # ===============================
 .env
+.env.*
+!.env.example
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
+*.pem
+*.key
 
 # ===============================
 # Logs
 # ===============================
 logs/
 *.log
+.eslintcache
+.cache/
 
 # ===============================
 # Build Files
@@ -56,6 +66,8 @@ coverage/
 # ===============================
 .DS_Store
 Thumbs.db
+desktop.ini
+Desktop.ini
 
 # ===============================
 # Prisma
@@ -67,6 +79,12 @@ prisma/dev.db
 # ===============================
 *.tmp
 *.bak
+*.swp
+*.swo
+*~
+files.txt
+files_utf8.txt
+file_list.json
 
 # ===============================
 # TypeScript
